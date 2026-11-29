@@ -29,4 +29,4 @@
 | Code readability | No major code readability issues found | 0 |
 | Version control | Commit messages are lacking in information and very few commits are used, try to be a little more informative and stagger your commits! | -1 |
 | Punctuality | Submitted on time | 0 |
-| | **Total** | *99/100** |
+| | **Total** | **99/100** |
